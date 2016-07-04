@@ -1,4 +1,4 @@
-Indicateurs meltingpot:
+# Indicateurs meltingpot:
 
 fabrication:
 nb panne machine
@@ -20,10 +20,16 @@ demandes d'achat non transformée
 liste articles dépassant le stock dispo
 l’état des articles ayant fait l’objet de très nombreuses commandes
 l’état des articles ayant subi une baisse de consommation
-indicateur qualité (satisfaction client)/produit
-suivi d'objectif, ratio financier
+
 
 expedition:
 nb d'article envoyé (/période)
 nb article en stock
 anticipation stock dans le futur
+
+marketing:
+% de réussite d’appel d’offres
+Niveaux de satisfaction interne des services
+Répartition des clients, répartis par produit, par région...
+indicateur qualité (satisfaction client)/produit
+suivi d'objectif, ratio financier
